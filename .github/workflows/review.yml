@@ -65,7 +65,7 @@ jobs:
       # The scan's moves, an artifact of vulnerabilities.yml's last run on main, which the called `move` job reads; a
       # called job may have no more than its caller grants.
       actions: read
-    uses: the-roganator/cv-software-factory-scratch/.github/workflows/review.yml@ac29bd431dd5fa618b20261f4b9dfbf333c1759c # main
+    uses: the-roganator/cv-software-factory-scratch/.github/workflows/review.yml@02ea90b58ba8440ce8afd7bec2e2a0707715edfe # main
     # The called jobs name the `review` and `scan-state` environments, this repository's, but a secret reaches a job
     # only when the caller passes it, even one held in that environment alone. The called workflow declares both keys,
     # so each is passed by name, and nothing else is.
