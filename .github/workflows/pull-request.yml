@@ -37,4 +37,4 @@ jobs:
     permissions:
       contents: read
       pull-requests: read # the title of the pull request a merge queue's commit was made for
-    uses: the-roganator/cv-software-factory-scratch/.github/workflows/pull-request.yml@c79ad804e3705c1b0f2a5ec043ae6d44ef2cc745 # main
+    uses: the-roganator/cv-software-factory-scratch/.github/workflows/pull-request.yml@e2aec119b518ee349291953b9c5bb41e8c7bc0bf # main
