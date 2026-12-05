@@ -2,5 +2,5 @@ apiVersion: kustomize.config.k8s.io/v1alpha1
 kind: Component
 images:
 - name: website
-  newName: ghcr.io/the-roganator/cv-worlds-worst-website
-  digest: sha256:4602f4b44ed4abe5fb2c38549456e0b34ca7735e7ef98cf82bc64864d2e88067
+  newName: ghcr.io/the-roganator/cv-worlds-worst-website-scratch
+  digest: sha256:4572270b857cb627d9e8511ab930b4a7a90d42b159ecfc874c749c6bbdeef77e
