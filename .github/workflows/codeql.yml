@@ -22,4 +22,4 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    uses: the-roganator/cv-software-factory/.github/workflows/codeql.yml@5c5d494d5db7546e957aa134d666d7d73dce4d71 # main
+    uses: the-roganator/cv-software-factory-scratch/.github/workflows/codeql.yml@c0446aa38c6a0fdab5c889abc85241710a5012c5 # main
