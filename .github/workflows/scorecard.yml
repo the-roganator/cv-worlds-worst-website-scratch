@@ -19,4 +19,4 @@ jobs:
       actions: read
       security-events: write # upload the results to code scanning
       id-token: write # publish the results
-    uses: the-roganator/cv-software-factory-scratch/.github/workflows/scorecard.yml@ae8daf1055824a6225912ad3d4cdb8e70b1e9548 # main
+    uses: the-roganator/cv-software-factory-scratch/.github/workflows/scorecard.yml@73dbc2e30b3c0dd4f46acb04a29aa3ff6d47a261 # main
