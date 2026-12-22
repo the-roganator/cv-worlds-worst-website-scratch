@@ -22,17 +22,17 @@
     "@opentelemetry/api": "^1.10.0",
     "@opentelemetry/core": "^3.1.1",
     "@opentelemetry/instrumentation": "^0.301.1",
-    "@opentelemetry/instrumentation-http": "^0.301.2",
-    "@opentelemetry/instrumentation-pino": "^0.71.0",
+    "@opentelemetry/instrumentation-http": "^0.302.0",
+    "@opentelemetry/instrumentation-pino": "^0.72.1",
     "@opentelemetry/resources": "^3.1.1",
-    "@opentelemetry/sdk-node": "^0.301.2",
+    "@opentelemetry/sdk-node": "^0.302.0",
     "pino": "^10.4.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
     "@types/node": "^24.19.2",
     "lefthook": "^2.1.17",
-    "make-dir": "2.1.0",
+    "make-dir": "5.1.0",
     "node-abi": "3.99.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.0"
