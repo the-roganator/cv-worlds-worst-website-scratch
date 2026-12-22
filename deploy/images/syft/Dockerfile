@@ -3,4 +3,4 @@
 # this file. Software Factory's daily scan lists its pin and the factory moves it, here rather than under .github/,
 # where no pull request of the factory's writes, so the move of this file is the whole change, and its merge builds and
 # signs with the new Syft (build.yml's paths).
-FROM ghcr.io/anchore/syft:v1.54.0@sha256:0356562f495d432056237fbea5cbc2d4839c9c75cd500784a66de2e7cc95ca7c
+FROM ghcr.io/anchore/syft:v1.58.0@sha256:1be4f32a53fdf0e20751603b88a26853044648089a017cc5cad7f5778a9fda03
