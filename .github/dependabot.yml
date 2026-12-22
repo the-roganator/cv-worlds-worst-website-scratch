@@ -20,15 +20,15 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
-      exclude: ["the-roganator/cv-software-factory/*"]
+      exclude: ["the-roganator/cv-software-factory-scratch/*"]
     commit-message:
       prefix: ci
     groups:
       factory:
-        patterns: ["the-roganator/cv-software-factory/*"]
+        patterns: ["the-roganator/cv-software-factory-scratch/*"]
       actions:
         patterns: ["*"]
-        exclude-patterns: ["the-roganator/cv-software-factory/*"]
+        exclude-patterns: ["the-roganator/cv-software-factory-scratch/*"]
 
   # The dev container's base image, which the scan has listed no move for. Microsoft's registry gives Dependabot no
   # publication date, so the cooldown holds only if it ever does: until then the image arrives at the first weekly run
