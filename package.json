@@ -5,7 +5,7 @@
   "description": "Mossop's Practical Sundries: the small shop that Software Factory looks after.",
   "license": "MIT",
   "type": "module",
-  "packageManager": "pnpm@12.16.1+sha512.091d1dee7927575661b25dab3c2ae31cafc1c54d6b71ed6a6600cf0c1cb10434a447eae14015f1b23e2e6bedeed79df94a932e2164d2832280dce3fb32f656d1",
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
   "engines": {
     "node": ">=24.21.0"
   },
@@ -20,21 +20,21 @@
     "@openfeature/flagd-provider": "^0.18.0",
     "@openfeature/server-sdk": "^1.23.0",
     "@opentelemetry/api": "^1.10.0",
-    "@opentelemetry/core": "^3.1.1",
-    "@opentelemetry/instrumentation": "^0.301.1",
+    "@opentelemetry/core": "^3.1.2",
+    "@opentelemetry/instrumentation": "^0.301.2",
     "@opentelemetry/instrumentation-http": "^0.301.2",
     "@opentelemetry/instrumentation-pino": "^0.71.0",
-    "@opentelemetry/resources": "^3.1.1",
+    "@opentelemetry/resources": "^3.1.2",
     "@opentelemetry/sdk-node": "^0.301.2",
     "pino": "^10.4.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@types/node": "^24.19.2",
-    "lefthook": "^2.1.17",
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^24.19.5",
+    "lefthook": "^2.3.3",
     "make-dir": "2.1.0",
-    "node-abi": "3.99.0",
+    "node-abi": "3.104.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
