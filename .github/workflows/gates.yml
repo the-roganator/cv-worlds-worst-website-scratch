@@ -49,7 +49,7 @@ jobs:
           AUTHOR: ${{ github.event.pull_request.user.login }}
         run: |
           kind=code
-          if [ "$GITHUB_EVENT_NAME" = pull_request ] && [ "$AUTHOR" = 'mrogan-software-factory[bot]' ]; then
+          if [ "$GITHUB_EVENT_NAME" = pull_request ] && [ "$AUTHOR" = 'the-roganator-scratch-factory[bot]' ]; then
             files=$(git diff --name-only HEAD^1 HEAD)
             other_lines=$(git diff --unified=0 HEAD^1 HEAD -- package.json | grep -E '^[-+]' | grep -vE '^(\+\+\+|---) ' | grep -vE '^[-+]  "version": "[^"]+",$' || true)
             if [ -n "$files" ] && ! grep -vqxE 'CHANGELOG\.md|package\.json' <<< "$files" && [ -z "$other_lines" ]; then
@@ -67,6 +67,6 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: the-roganator/cv-software-factory/.github/workflows/app-gates.yml@2d33de8b67d8e297bd8f2479b323c24cf0b4c9f3 # main
+    uses: the-roganator/cv-software-factory-scratch/.github/workflows/app-gates.yml@eecad4fef9d964b350eeaaf4e92a011d301e91b5 # main
     with:
       skip: ${{ needs.kind.outputs.kind != 'code' }}
